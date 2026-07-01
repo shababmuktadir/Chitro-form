@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admission Form | Chitro Academy</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            background:#f4f6f9;
+        }
+
+        .container{
+            width:100%;
+            max-width:1100px;
+            margin:30px auto;
+            padding:20px;
+        }
+
+        .card{
+            background:#fff;
+            border-radius:12px;
+            overflow:hidden;
+            box-shadow:0 8px 25px rgba(0,0,0,.12);
+        }
+
+        .header{
+            background:#0d6efd;
+            color:#fff;
+            text-align:center;
+            padding:25px;
+        }
+
+        .header h1{
+            font-size:32px;
+            margin-bottom:8px;
+        }
+
+        .header p{
+            opacity:.9;
+            font-size:16px;
+        }
+
+        .form-wrapper{
+            padding:10px;
+        }
+
+        iframe{
+            width:100%;
+            height:2108px;
+            border:none;
+        }
+
+        @media(max-width:768px){
+            .container{
+                margin:10px;
+                padding:0;
+            }
+
+            .header h1{
+                font-size:24px;
+            }
+
+            iframe{
+                height:2200px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <div class="card">
+
+        <div class="header">
+            <h1>Admission Form</h1>
+            <p>Please fill out the form carefully.</p>
+        </div>
+
+        <div class="form-wrapper">
+
+            <iframe
+                src="https://docs.google.com/forms/d/e/1FAIpQLSdXLmlcoLy0TEUUXKixqq89aZYyVG7chXyG4prwZxTCSJBr1g/viewform?embedded=true"
+                loading="lazy">
+                Loading…
+            </iframe>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
